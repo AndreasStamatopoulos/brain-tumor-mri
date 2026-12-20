@@ -41,6 +41,8 @@ Each model used seeds 42, 100 and 2026. Means give equal weight to seeds. Error 
 
 ## Audit of the official split
 
+[Appendix A](appendix.md) recomputes segmentation Dice after excluding the seven shared test images, examines repeated misses on small masks and outlines follow-up experiments.
+
 SHA-256 comparisons found seven distinct JPG hashes shared across the official training and test partitions of each task. Seven test files match nine training files per task. The two tasks draw on the same underlying collection. These counts must not be added as independent cases. Run [audit_data.py](../analysis/audit_data.py) against the original release to check the counts.
 
 Segmentation kept identical image hashes together during the internal training–validation split. For seeds 42, 100 and 2026 the internal training set shared seven, four and three hashes with the official test set, respectively. The remaining shared hashes belonged to validation. Classification used a stratified image-level split.
@@ -62,8 +64,8 @@ Hybrid B now verifies a freshly reproduced A run against its saved local preflig
 
 ## Sources
 
-- Fateh et al., [BRISC dataset paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12982668/) and [dataset release](https://www.kaggle.com/datasets/briscdataset/brisc2025).
+- A. Fateh, Y. Rezvani, S. Moayedi, S. Rezvani, F. Fateh, M. Fateh and V. Abolghasemi. [BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification](https://doi.org/10.1038/s41597-026-06753-y). *Scientific Data* 13, 361 (2026). The figures use resized [BRISC 2025 images and annotations](https://www.kaggle.com/datasets/briscdataset/brisc2025) with labels and prediction overlays added for this study.
 - Model references and implementations include [torchvision](https://github.com/pytorch/vision), [timm](https://github.com/huggingface/pytorch-image-models), [Vim](https://github.com/hustvl/Vim), [VMamba](https://github.com/MzeroMiko/VMamba), [LeViT](https://github.com/facebookresearch/LeViT), [Segmenter](https://github.com/rstrudel/segmenter), [Swin-Unet](https://github.com/HuCaoFighting/Swin-Unet), [TransUNet](https://github.com/Beckschen/TransUNet) and [U-Mamba](https://github.com/bowang-lab/U-Mamba). The thesis uses adaptations described in the training scripts.
 - The signed-distance convention follows [Kervadec et al., Boundary loss](https://github.com/LIVIAETS/boundary-loss). The [hybrid design notes](architecture.md) document the implementation choices.
 
-External datasets, code and weights retain their respective terms.
+The [NLM dataset catalogue](https://datasetcatalog.nlm.nih.gov/dataset?q=0002383468) lists BRISC 2025 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). External code and weights retain their respective terms.

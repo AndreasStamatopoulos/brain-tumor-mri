@@ -10,7 +10,7 @@ I compared six classifiers and seven segmentation models on BRISC, then built a 
 
 *Hybrid B, seed 42. On the right, the prediction in pink misses the entire annotated glioma in amber. These are [three selected examples](docs/evidence.md#segmentation-examples) from the BRISC test set.*
 
-[All 13 baselines](docs/evidence.md#scores-by-seed) · [Architecture diagram](docs/architecture.md) · [Training guide](docs/reproduction.md) · [Data audit](docs/evidence.md#audit-of-the-official-split)
+[All 13 baselines](docs/evidence.md#scores-by-seed) · [Architecture diagram](docs/architecture.md) · [Training guide](docs/reproduction.md) · [Appendix A](docs/appendix.md)
 
 ## Benchmark results
 
@@ -21,7 +21,7 @@ I compared six classifiers and seven segmentation models on BRISC, then built a 
 
 **Evaluation limits.** The same official test sets were reused for all three seeds. In each task, seven test images had byte-identical copies in the official training partition. Reliable patient identifiers were unavailable. The scores describe this image-level benchmark and may overestimate performance on new patients. [Read the audit](docs/evidence.md).
 
-Swin-Unet achieved a mean Dice of 0.9411 for meningiomas and 0.7554 for gliomas. In one small glioma example, all seven baselines missed the annotated region entirely. The overall mean hides that failure.
+**Post-thesis analysis.** Excluding the seven matches from segmentation scoring left the ranking of all nine configurations unchanged. Swin-Unet scored **0.86268 Dice on 853 slices**. It missed the entire annotated region in all three runs on 6 of 125 small masks and 5 of 728 larger masks. [Appendix A covers duplicate exclusion, mask size and future work](docs/appendix.md).
 
 ResNet34-U-Net processed **544 images/s** on the NVIDIA L4 versus **266 images/s** for Swin-Unet, with a decrease of **0.0071 Dice**. These GPU-only forward rates average two comparable timings for ResNet34-U-Net and three for Swin-Unet.
 
@@ -46,6 +46,7 @@ With Python 3.12, run the following from the repository root. These commands use
 git clone https://github.com/AndreasStamatopoulos/brain-tumor-mri.git
 cd brain-tumor-mri
 python analysis/report.py
+python -X utf8 analysis/sensitivity.py
 python -m unittest discover -s tests -v
 ```
 

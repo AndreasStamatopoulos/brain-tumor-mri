@@ -58,44 +58,57 @@ def ranked(group, field):
 
 
 def figure(cls, seg):
-    """Render the observed seed values. Independent scales avoid comparing unlike metrics."""
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="528" viewBox="0 0 1120 528" role="img">',
-             '<title>BRISC test results for six classifiers and seven segmentation baselines</title>',
-             '<rect width="1120" height="528" fill="#f6f8fb"/>',
-             '<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e48">']
+    """Show every seed and the sample SD. Cell shade represents within-seed rank."""
+    out = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="924" '
+        'viewBox="0 0 1000 924" role="img" aria-labelledby="title description">',
+        '<title id="title">BRISC test scores by model and training seed</title>',
+        '<desc id="description">Rows sorted by mean. Darker cells indicate higher rank '
+        'within a seed and task. The right column reports mean and sample standard deviation.</desc>',
+        '<rect width="1000" height="924" fill="#ffffff"/>',
+        '<g font-family="Arial, Helvetica, sans-serif">',
+    ]
+    ink, muted = "#172b40", "#4c6176"
+    seeds = sorted(SEEDS)
 
-    def label(x, y, text, size=16, color="#152e48", weight=400, anchor="start"):
-        parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
-                     f'font-weight="{weight}" text-anchor="{anchor}">{escape(text)}</text>')
+    def text(x, y, value, size=21, color=ink, bold=False, anchor="middle"):
+        weight = 700 if bold else 400
+        out.append(f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" '
+                   f'font-weight="{weight}" fill="{color}">{escape(value)}</text>')
 
-    label(30, 40, "BRISC  /  Official test sets", 25, weight=700)
-    label(1090, 40, "Each dot represents one training seed", 16, "#4c6177", anchor="end")
-    parts.append('<path d="M30 62H1090 M560 86V458" stroke="#c7d4e0"/>')
-    for off, group, field, title, low, high, color in (
-        (30, cls, "accuracy", "Classification accuracy", 97.5, 100, "#1867aa"),
-        (585, seg, "dice", "Segmentation Dice", .80, .87, "#007761"),
-    ):
-        label(off, 101, title, 21, color, 700)
-        label(off + 500, 101, "Mean", 15, anchor="end")
-        left = off + 167
-        for i in range(3):
-            x = left + 122 * i
-            tick = low + (high - low) * i / 2
-            label(x, 137, f"{tick:g}%" if low > 1 else f"{tick:.3f}", 13, "#52677b", anchor="middle")
-            parts.append(f'<path d="M{x} 151V455" stroke="#d4dfe8"/>')
-        for index, (name, runs) in enumerate(ranked(group, field)):
-            y = 172 + 44 * index
-            scores = [v * (100 if low > 1 else 1) for v in values(runs, field)]
-            points = [left + 244 * (v - low) / (high - low) for v in scores]
-            label(off, y + 5, name.replace("_Bot", " Bot"), 15, weight=700 if index == 0 else 400)
-            parts.append(f'<path d="M{min(points)} {y}H{max(points)}" stroke="{color}" stroke-width="2"/>')
-            for x, dy in zip(points, (-4, 0, 4)):
-                parts.append(f'<circle cx="{x:.2f}" cy="{y + dy}" r="5" fill="{color}" stroke="white"/>')
-            value = f"{mean(scores):.2f}%" if low > 1 else f"{mean(scores):.4f}"
-            label(off + 500, y + 5, value, 16, color, 700, "end")
-    parts.append('<path d="M30 472H1090" stroke="#c7d4e0"/>')
-    label(30, 505, "Seeds 42, 100 and 2026   /   1,000 classification images   /   860 segmentation pairs   /   Different horizontal scales", 15, "#4c6177")
-    return "\n".join(parts + ["</g></svg>\n"])
+    def section(top, title, group, field, palette):
+        ordered = ranked(group, field)
+        accuracy = field == "accuracy"
+        text(32, top, title, 26, ink, True, "start")
+        text(966, top, "1,000 test images" if accuracy else "860 test pairs", 19, muted, False, "end")
+        text(32, top + 44, "Model", 19, muted, False, "start")
+        text(843, top + 44, "Mean ± SD", 19, muted)
+        for j, seed in enumerate(seeds):
+            text(364 + 137*j, top + 44, f"Seed {seed}", 19, muted)
+        for i, (name, runs) in enumerate(ordered):
+            y = top + 59 + i*46
+            scores = values(runs, field)
+            name = {"U-Mamba_Bot": "U-Mamba Bot 2D", "Segmenter": "Segmenter ViT-S/16"}.get(name, name)
+            text(32, y + 29, name, 21, ink, i == 0, "start")
+            for j, seed in enumerate(seeds):
+                score = runs[seed][field]
+                rank = sum(other[seed][field] > score for other in group.values())
+                x = 364 + 137*j
+                out.append(f'<rect x="{x-67}" y="{y}" width="134" height="43" fill="{palette[rank]}"/>')
+                display = f"{100*score:.2f}" if accuracy else f"{score:.4f}"
+                text(x, y+29, display, 21, "#ffffff" if rank < 2 else ink)
+            summary = (f"{100*mean(scores):.2f} ± {100*stdev(scores):.2f}" if accuracy
+                       else f"{mean(scores):.4f} ± {stdev(scores):.4f}")
+            text(843, y+29, summary, 21, ink, i == 0)
+            out.append(f'<path d="M32 {y+44}H284 M720 {y+44}H966" stroke="#e1e7ec"/>')
+
+    section(43, "Classification accuracy (%)", cls, "accuracy",
+            ["#123f73", "#28629b", "#97bfdf", "#c0dbef", "#dfedf7", "#eff5fa"])
+    section(449, "Segmentation Dice", seg, "dice",
+            ["#075454", "#197474", "#89c8c0", "#acddd6", "#ccebe5", "#e0f3ef", "#f0f8f6"])
+    text(32, 887, "Darker cells indicate higher rank within each seed and task. SD is the sample standard deviation.",
+         18, muted, False, "start")
+    return "\n".join(out + ["</g></svg>\n"])
 
 
 def main():

@@ -2,6 +2,28 @@
 
 [Overview](../README.md) · [Training guide](reproduction.md)
 
+## Scores by seed
+
+![Classification accuracy and segmentation Dice for all 13 baselines. Swin-Tiny and Swin-Unet lead their respective tasks on every seed.](benchmark.svg)
+
+Swin-Tiny and Swin-Unet led their tasks in each of the three runs. The order below first place varied. For example, TransUNet ranked fifth for seed 42 and second for both other seeds. Shading encodes rank, so the numbers show how far apart the models were.
+
+[Classification scores](../results/classification.csv) · [Segmentation scores](../results/segmentation.json) · [Rebuild the figure](../analysis/report.py)
+
+## Segmentation examples
+
+![Three Hybrid B test cases with correct tumor pixels, missed tumor and false positives overlaid on MRI](hybrid-cases.png)
+
+These three cases illustrate the range of outcomes for **Hybrid B, seed 42**. The first appeared in thesis Figure 4.19 as a baseline example. The other two appeared in Figure 5.4. All three overlays here use Hybrid B predictions. The colors compare the predicted and reference masks on the 224 × 224 evaluation grid.
+
+| BRISC test ID | Tumor type | Correct tumor pixels | Missed tumor pixels | False positives | Dice |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 00304 | Meningioma | 5,326 | 84 | 67 | 0.986 |
+| 00855 | Pituitary tumor | 287 | 10 | 107 | 0.831 |
+| 00001 | Glioma | 0 | 222 | 960 | 0.000 |
+
+The scores use twice the correctly segmented tumor area divided by the sum of the predicted and annotated areas. The three examples are illustrative. The benchmark averages all 860 test pairs. Source images and annotations come from [BRISC, Fateh et al.](https://www.kaggle.com/datasets/briscdataset/brisc2025).
+
 ## Study design
 
 The BRISC benchmark contains 2D contrast-enhanced T1-weighted MRI slices. Classification predicts glioma, meningioma, pituitary tumor or no tumor. Segmentation predicts a binary foreground mask on tumor-bearing images. Both tasks use 224 × 224 inputs.

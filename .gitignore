@@ -28,5 +28,7 @@ Thumbs.db
 *.nii*
 *.jpg
 *.png
+!/docs/hybrid-cases.png
+!/docs/hybrid-architecture.png
 *.pem
 *.key

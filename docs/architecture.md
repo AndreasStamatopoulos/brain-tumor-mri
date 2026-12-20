@@ -1,8 +1,14 @@
 # Hybrid segmentation architecture
 
-Version: 1.0.0. Date: 2026-10-06. Trainable/total parameters: **27,532,121**.
+The encoder extracts local features with ResNet-34. Swin blocks connect nearby windows at two resolutions. At the bottleneck, SS2D scans the feature map in four directions. The decoder uses cross-attention on the deepest skip and concatenates the remaining skips.
 
-This is the specific architecture proposed for the BRISC study, not a reproduction of a named published hybrid. It implements the ResNet34 → Swin → SS2D → deep cross-attention → convolutional decoder design. `experiment_config.py:architecture_spec()` is the machine-readable specification saved with every run.
+![Encoder, SS2D bottleneck and decoder of the hybrid model shared by experiments A and B](hybrid-architecture.png)
+
+*Figure 5.1 from the [NTUA diploma thesis](../README.md#thesis), p. 224. The upper-right image shows the BRISC reference annotation. The model outputs a 224 × 224 map of logits.*
+
+## Tensor dimensions
+
+Both experiments use **27,532,121 trainable parameters**. See the [PyTorch implementation](../hybrid/a/hybrid_model.py) and [architecture specification](../hybrid/a/experiment_config.py).
 
 | Stage | Output tensor, excluding batch | Connection |
 |---|---|---|

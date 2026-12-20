@@ -1,104 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="528" viewBox="0 0 1120 528" role="img">
-<title>BRISC test results for six classifiers and seven segmentation baselines</title>
-<rect width="1120" height="528" fill="#f6f8fb"/>
-<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e48">
-<text x="30" y="40" font-size="25" fill="#152e48" font-weight="700" text-anchor="start">BRISC  /  Official test sets</text>
-<text x="1090" y="40" font-size="16" fill="#4c6177" font-weight="400" text-anchor="end">Each dot represents one training seed</text>
-<path d="M30 62H1090 M560 86V458" stroke="#c7d4e0"/>
-<text x="30" y="101" font-size="21" fill="#1867aa" font-weight="700" text-anchor="start">Classification accuracy</text>
-<text x="530" y="101" font-size="15" fill="#152e48" font-weight="400" text-anchor="end">Mean</text>
-<text x="197" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">97.5%</text>
-<path d="M197 151V455" stroke="#d4dfe8"/>
-<text x="319" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">98.75%</text>
-<path d="M319 151V455" stroke="#d4dfe8"/>
-<text x="441" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">100%</text>
-<path d="M441 151V455" stroke="#d4dfe8"/>
-<text x="30" y="177" font-size="15" fill="#152e48" font-weight="700" text-anchor="start">Swin-Tiny</text>
-<path d="M362.9200000000003 172H411.72000000000025" stroke="#1867aa" stroke-width="2"/>
-<circle cx="362.92" cy="168" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="392.20" cy="172" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="411.72" cy="176" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="177" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.47%</text>
-<text x="30" y="221" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">VMamba-Tiny</text>
-<path d="M343.4 216H401.95999999999947" stroke="#1867aa" stroke-width="2"/>
-<circle cx="343.40" cy="212" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="362.92" cy="216" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="401.96" cy="220" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="221" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.27%</text>
-<text x="30" y="265" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">DenseNet-201</text>
-<path d="M333.64000000000055 260H382.44000000000057" stroke="#1867aa" stroke-width="2"/>
-<circle cx="353.16" cy="256" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="333.64" cy="260" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="382.44" cy="264" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="265" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.13%</text>
-<text x="30" y="309" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ResNet-50</text>
-<path d="M284.84000000000054 304H372.6799999999997" stroke="#1867aa" stroke-width="2"/>
-<circle cx="284.84" cy="300" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="372.68" cy="304" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="362.92" cy="308" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="309" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.97%</text>
-<text x="30" y="353" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">Vim-Small</text>
-<path d="M255.55999999999943 348H333.64000000000055" stroke="#1867aa" stroke-width="2"/>
-<circle cx="333.64" cy="344" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="255.56" cy="348" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="333.64" cy="352" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="353" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.63%</text>
-<text x="30" y="397" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ViT-Small/16</text>
-<path d="M216.52000000000027 392H284.84000000000054" stroke="#1867aa" stroke-width="2"/>
-<circle cx="245.80" cy="388" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="284.84" cy="392" r="5" fill="#1867aa" stroke="white"/>
-<circle cx="216.52" cy="396" r="5" fill="#1867aa" stroke="white"/>
-<text x="530" y="397" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.03%</text>
-<text x="585" y="101" font-size="21" fill="#007761" font-weight="700" text-anchor="start">Segmentation Dice</text>
-<text x="1085" y="101" font-size="15" fill="#152e48" font-weight="400" text-anchor="end">Mean</text>
-<text x="752" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.800</text>
-<path d="M752 151V455" stroke="#d4dfe8"/>
-<text x="874" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.835</text>
-<path d="M874 151V455" stroke="#d4dfe8"/>
-<text x="996" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.870</text>
-<path d="M996 151V455" stroke="#d4dfe8"/>
-<text x="585" y="177" font-size="15" fill="#152e48" font-weight="700" text-anchor="start">Swin-Unet</text>
-<path d="M964.6513437527623 172H977.688763990421" stroke="#007761" stroke-width="2"/>
-<circle cx="964.65" cy="168" r="5" fill="#007761" stroke="white"/>
-<circle cx="975.42" cy="172" r="5" fill="#007761" stroke="white"/>
-<circle cx="977.69" cy="176" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="177" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8633</text>
-<text x="585" y="221" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">TransUNet</text>
-<path d="M937.5520134600403 216H969.8446868381101" stroke="#007761" stroke-width="2"/>
-<circle cx="937.55" cy="212" r="5" fill="#007761" stroke="white"/>
-<circle cx="966.69" cy="216" r="5" fill="#007761" stroke="white"/>
-<circle cx="969.84" cy="220" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="221" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8591</text>
-<text x="585" y="265" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">U-Net</text>
-<path d="M944.5596488790724 260H964.195435388995" stroke="#007761" stroke-width="2"/>
-<circle cx="944.56" cy="256" r="5" fill="#007761" stroke="white"/>
-<circle cx="948.81" cy="260" r="5" fill="#007761" stroke="white"/>
-<circle cx="964.20" cy="264" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="265" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8575</text>
-<text x="585" y="309" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ResNet34-U-Net</text>
-<path d="M944.77140365047 304H949.6881591578305" stroke="#007761" stroke-width="2"/>
-<circle cx="944.77" cy="300" r="5" fill="#007761" stroke="white"/>
-<circle cx="949.69" cy="304" r="5" fill="#007761" stroke="white"/>
-<circle cx="949.27" cy="308" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="309" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8562</text>
-<text x="585" y="353" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">LeViT-UNet-192</text>
-<path d="M932.5642544462866 348H942.7055656248303" stroke="#007761" stroke-width="2"/>
-<circle cx="942.71" cy="344" r="5" fill="#007761" stroke="white"/>
-<circle cx="938.05" cy="348" r="5" fill="#007761" stroke="white"/>
-<circle cx="932.56" cy="352" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="353" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8533</text>
-<text x="585" y="397" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">U-Mamba Bot</text>
-<path d="M917.3746838439417 392H941.8855520954191" stroke="#007761" stroke-width="2"/>
-<circle cx="917.37" cy="388" r="5" fill="#007761" stroke="white"/>
-<circle cx="935.24" cy="392" r="5" fill="#007761" stroke="white"/>
-<circle cx="941.89" cy="396" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="397" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8515</text>
-<text x="585" y="441" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">Segmenter</text>
-<path d="M759.54856906111 436H763.0040286280056" stroke="#007761" stroke-width="2"/>
-<circle cx="763.00" cy="432" r="5" fill="#007761" stroke="white"/>
-<circle cx="761.40" cy="436" r="5" fill="#007761" stroke="white"/>
-<circle cx="759.55" cy="440" r="5" fill="#007761" stroke="white"/>
-<text x="1085" y="441" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8027</text>
-<path d="M30 472H1090" stroke="#c7d4e0"/>
-<text x="30" y="505" font-size="15" fill="#4c6177" font-weight="400" text-anchor="start">Seeds 42, 100 and 2026   /   1,000 classification images   /   860 segmentation pairs   /   Different horizontal scales</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="924" viewBox="0 0 1000 924" role="img" aria-labelledby="title description">
+<title id="title">BRISC test scores by model and training seed</title>
+<desc id="description">Rows sorted by mean. Darker cells indicate higher rank within a seed and task. The right column reports mean and sample standard deviation.</desc>
+<rect width="1000" height="924" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="43" text-anchor="start" font-size="26" font-weight="700" fill="#172b40">Classification accuracy (%)</text>
+<text x="966" y="43" text-anchor="end" font-size="19" font-weight="400" fill="#4c6176">1,000 test images</text>
+<text x="32" y="87" text-anchor="start" font-size="19" font-weight="400" fill="#4c6176">Model</text>
+<text x="843" y="87" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Mean ± SD</text>
+<text x="364" y="87" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 42</text>
+<text x="501" y="87" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 100</text>
+<text x="638" y="87" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 2026</text>
+<text x="32" y="131" text-anchor="start" font-size="21" font-weight="700" fill="#172b40">Swin-Tiny</text>
+<rect x="297" y="102" width="134" height="43" fill="#123f73"/>
+<text x="364" y="131" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.20</text>
+<rect x="434" y="102" width="134" height="43" fill="#123f73"/>
+<text x="501" y="131" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.50</text>
+<rect x="571" y="102" width="134" height="43" fill="#123f73"/>
+<text x="638" y="131" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.70</text>
+<text x="843" y="131" text-anchor="middle" font-size="21" font-weight="700" fill="#172b40">99.47 ± 0.25</text>
+<path d="M32 146H284 M720 146H966" stroke="#e1e7ec"/>
+<text x="32" y="177" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">VMamba-Tiny</text>
+<rect x="297" y="148" width="134" height="43" fill="#97bfdf"/>
+<text x="364" y="177" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.00</text>
+<rect x="434" y="148" width="134" height="43" fill="#97bfdf"/>
+<text x="501" y="177" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.20</text>
+<rect x="571" y="148" width="134" height="43" fill="#28629b"/>
+<text x="638" y="177" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.60</text>
+<text x="843" y="177" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.27 ± 0.31</text>
+<path d="M32 192H284 M720 192H966" stroke="#e1e7ec"/>
+<text x="32" y="223" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">DenseNet-201</text>
+<rect x="297" y="194" width="134" height="43" fill="#28629b"/>
+<text x="364" y="223" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.10</text>
+<rect x="434" y="194" width="134" height="43" fill="#c0dbef"/>
+<text x="501" y="223" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.90</text>
+<rect x="571" y="194" width="134" height="43" fill="#97bfdf"/>
+<text x="638" y="223" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.40</text>
+<text x="843" y="223" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.13 ± 0.25</text>
+<path d="M32 238H284 M720 238H966" stroke="#e1e7ec"/>
+<text x="32" y="269" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">ResNet-50</text>
+<rect x="297" y="240" width="134" height="43" fill="#dfedf7"/>
+<text x="364" y="269" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.40</text>
+<rect x="434" y="240" width="134" height="43" fill="#28629b"/>
+<text x="501" y="269" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">99.30</text>
+<rect x="571" y="240" width="134" height="43" fill="#c0dbef"/>
+<text x="638" y="269" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">99.20</text>
+<text x="843" y="269" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.97 ± 0.49</text>
+<path d="M32 284H284 M720 284H966" stroke="#e1e7ec"/>
+<text x="32" y="315" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">Vim-Small</text>
+<rect x="297" y="286" width="134" height="43" fill="#c0dbef"/>
+<text x="364" y="315" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.90</text>
+<rect x="434" y="286" width="134" height="43" fill="#eff5fa"/>
+<text x="501" y="315" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.10</text>
+<rect x="571" y="286" width="134" height="43" fill="#dfedf7"/>
+<text x="638" y="315" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.90</text>
+<text x="843" y="315" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.63 ± 0.46</text>
+<path d="M32 330H284 M720 330H966" stroke="#e1e7ec"/>
+<text x="32" y="361" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">ViT-Small/16</text>
+<rect x="297" y="332" width="134" height="43" fill="#eff5fa"/>
+<text x="364" y="361" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.00</text>
+<rect x="434" y="332" width="134" height="43" fill="#dfedf7"/>
+<text x="501" y="361" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.40</text>
+<rect x="571" y="332" width="134" height="43" fill="#eff5fa"/>
+<text x="638" y="361" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">97.70</text>
+<text x="843" y="361" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">98.03 ± 0.35</text>
+<path d="M32 376H284 M720 376H966" stroke="#e1e7ec"/>
+<text x="32" y="449" text-anchor="start" font-size="26" font-weight="700" fill="#172b40">Segmentation Dice</text>
+<text x="966" y="449" text-anchor="end" font-size="19" font-weight="400" fill="#4c6176">860 test pairs</text>
+<text x="32" y="493" text-anchor="start" font-size="19" font-weight="400" fill="#4c6176">Model</text>
+<text x="843" y="493" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Mean ± SD</text>
+<text x="364" y="493" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 42</text>
+<text x="501" y="493" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 100</text>
+<text x="638" y="493" text-anchor="middle" font-size="19" font-weight="400" fill="#4c6176">Seed 2026</text>
+<text x="32" y="537" text-anchor="start" font-size="21" font-weight="700" fill="#172b40">Swin-Unet</text>
+<rect x="297" y="508" width="134" height="43" fill="#075454"/>
+<text x="364" y="537" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8610</text>
+<rect x="434" y="508" width="134" height="43" fill="#075454"/>
+<text x="501" y="537" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8641</text>
+<rect x="571" y="508" width="134" height="43" fill="#075454"/>
+<text x="638" y="537" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8647</text>
+<text x="843" y="537" text-anchor="middle" font-size="21" font-weight="700" fill="#172b40">0.8633 ± 0.0020</text>
+<path d="M32 552H284 M720 552H966" stroke="#e1e7ec"/>
+<text x="32" y="583" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">TransUNet</text>
+<rect x="297" y="554" width="134" height="43" fill="#ccebe5"/>
+<text x="364" y="583" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8532</text>
+<rect x="434" y="554" width="134" height="43" fill="#197474"/>
+<text x="501" y="583" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8616</text>
+<rect x="571" y="554" width="134" height="43" fill="#197474"/>
+<text x="638" y="583" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8625</text>
+<text x="843" y="583" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8591 ± 0.0051</text>
+<path d="M32 598H284 M720 598H966" stroke="#e1e7ec"/>
+<text x="32" y="629" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">U-Net</text>
+<rect x="297" y="600" width="134" height="43" fill="#89c8c0"/>
+<text x="364" y="629" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8552</text>
+<rect x="434" y="600" width="134" height="43" fill="#acddd6"/>
+<text x="501" y="629" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8565</text>
+<rect x="571" y="600" width="134" height="43" fill="#89c8c0"/>
+<text x="638" y="629" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8609</text>
+<text x="843" y="629" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8575 ± 0.0030</text>
+<path d="M32 644H284 M720 644H966" stroke="#e1e7ec"/>
+<text x="32" y="675" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">ResNet34-U-Net</text>
+<rect x="297" y="646" width="134" height="43" fill="#197474"/>
+<text x="364" y="675" text-anchor="middle" font-size="21" font-weight="400" fill="#ffffff">0.8553</text>
+<rect x="434" y="646" width="134" height="43" fill="#89c8c0"/>
+<text x="501" y="675" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8567</text>
+<rect x="571" y="646" width="134" height="43" fill="#acddd6"/>
+<text x="638" y="675" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8566</text>
+<text x="843" y="675" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8562 ± 0.0008</text>
+<path d="M32 690H284 M720 690H966" stroke="#e1e7ec"/>
+<text x="32" y="721" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">LeViT-UNet-192</text>
+<rect x="297" y="692" width="134" height="43" fill="#acddd6"/>
+<text x="364" y="721" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8547</text>
+<rect x="434" y="692" width="134" height="43" fill="#ccebe5"/>
+<text x="501" y="721" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8534</text>
+<rect x="571" y="692" width="134" height="43" fill="#e0f3ef"/>
+<text x="638" y="721" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8518</text>
+<text x="843" y="721" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8533 ± 0.0015</text>
+<path d="M32 736H284 M720 736H966" stroke="#e1e7ec"/>
+<text x="32" y="767" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">U-Mamba Bot 2D</text>
+<rect x="297" y="738" width="134" height="43" fill="#e0f3ef"/>
+<text x="364" y="767" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8474</text>
+<rect x="434" y="738" width="134" height="43" fill="#e0f3ef"/>
+<text x="501" y="767" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8526</text>
+<rect x="571" y="738" width="134" height="43" fill="#ccebe5"/>
+<text x="638" y="767" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8545</text>
+<text x="843" y="767" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8515 ± 0.0036</text>
+<path d="M32 782H284 M720 782H966" stroke="#e1e7ec"/>
+<text x="32" y="813" text-anchor="start" font-size="21" font-weight="400" fill="#172b40">Segmenter ViT-S/16</text>
+<rect x="297" y="784" width="134" height="43" fill="#f0f8f6"/>
+<text x="364" y="813" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8032</text>
+<rect x="434" y="784" width="134" height="43" fill="#f0f8f6"/>
+<text x="501" y="813" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8027</text>
+<rect x="571" y="784" width="134" height="43" fill="#f0f8f6"/>
+<text x="638" y="813" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8022</text>
+<text x="843" y="813" text-anchor="middle" font-size="21" font-weight="400" fill="#172b40">0.8027 ± 0.0005</text>
+<path d="M32 828H284 M720 828H966" stroke="#e1e7ec"/>
+<text x="32" y="887" text-anchor="start" font-size="18" font-weight="400" fill="#4c6176">Darker cells indicate higher rank within each seed and task. SD is the sample standard deviation.</text>
 </g></svg>

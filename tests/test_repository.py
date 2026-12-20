@@ -40,7 +40,16 @@ class RepositoryTests(unittest.TestCase):
     def test_figure(self):
         cls, seg, _ = metrics()
         svg = figure(cls, seg)
-        ET.fromstring(svg)
+        root = ET.fromstring(svg)
+        cells = root.findall(".//{http://www.w3.org/2000/svg}rect")[1:]
+        self.assertEqual(len(cells), 39)
+        labels = [node.text for node in root.findall(".//{http://www.w3.org/2000/svg}text")]
+        for row in cls.values():
+            for score in values(row, "accuracy"):
+                self.assertIn(f"{100 * score:.2f}", labels)
+        for row in seg.values():
+            for score in values(row, "dice"):
+                self.assertIn(f"{score:.4f}", labels)
         self.assertEqual(svg, (ROOT / "docs/benchmark.svg").read_text(encoding="utf-8"))
 
     def test_split_indices(self):

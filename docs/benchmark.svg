@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="528" viewBox="0 0 1120 528" role="img">
+<title>BRISC test results for six classifiers and seven segmentation baselines</title>
+<rect width="1120" height="528" fill="#f6f8fb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e48">
+<text x="30" y="40" font-size="25" fill="#152e48" font-weight="700" text-anchor="start">BRISC  /  Official test sets</text>
+<text x="1090" y="40" font-size="16" fill="#4c6177" font-weight="400" text-anchor="end">Each dot represents one training seed</text>
+<path d="M30 62H1090 M560 86V458" stroke="#c7d4e0"/>
+<text x="30" y="101" font-size="21" fill="#1867aa" font-weight="700" text-anchor="start">Classification accuracy</text>
+<text x="530" y="101" font-size="15" fill="#152e48" font-weight="400" text-anchor="end">Mean</text>
+<text x="197" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">97.5%</text>
+<path d="M197 151V455" stroke="#d4dfe8"/>
+<text x="319" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">98.75%</text>
+<path d="M319 151V455" stroke="#d4dfe8"/>
+<text x="441" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">100%</text>
+<path d="M441 151V455" stroke="#d4dfe8"/>
+<text x="30" y="177" font-size="15" fill="#152e48" font-weight="700" text-anchor="start">Swin-Tiny</text>
+<path d="M362.9200000000003 172H411.72000000000025" stroke="#1867aa" stroke-width="2"/>
+<circle cx="362.92" cy="168" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="392.20" cy="172" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="411.72" cy="176" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="177" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.47%</text>
+<text x="30" y="221" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">VMamba-Tiny</text>
+<path d="M343.4 216H401.95999999999947" stroke="#1867aa" stroke-width="2"/>
+<circle cx="343.40" cy="212" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="362.92" cy="216" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="401.96" cy="220" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="221" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.27%</text>
+<text x="30" y="265" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">DenseNet-201</text>
+<path d="M333.64000000000055 260H382.44000000000057" stroke="#1867aa" stroke-width="2"/>
+<circle cx="353.16" cy="256" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="333.64" cy="260" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="382.44" cy="264" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="265" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">99.13%</text>
+<text x="30" y="309" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ResNet-50</text>
+<path d="M284.84000000000054 304H372.6799999999997" stroke="#1867aa" stroke-width="2"/>
+<circle cx="284.84" cy="300" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="372.68" cy="304" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="362.92" cy="308" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="309" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.97%</text>
+<text x="30" y="353" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">Vim-Small</text>
+<path d="M255.55999999999943 348H333.64000000000055" stroke="#1867aa" stroke-width="2"/>
+<circle cx="333.64" cy="344" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="255.56" cy="348" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="333.64" cy="352" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="353" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.63%</text>
+<text x="30" y="397" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ViT-Small/16</text>
+<path d="M216.52000000000027 392H284.84000000000054" stroke="#1867aa" stroke-width="2"/>
+<circle cx="245.80" cy="388" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="284.84" cy="392" r="5" fill="#1867aa" stroke="white"/>
+<circle cx="216.52" cy="396" r="5" fill="#1867aa" stroke="white"/>
+<text x="530" y="397" font-size="16" fill="#1867aa" font-weight="700" text-anchor="end">98.03%</text>
+<text x="585" y="101" font-size="21" fill="#007761" font-weight="700" text-anchor="start">Segmentation Dice</text>
+<text x="1085" y="101" font-size="15" fill="#152e48" font-weight="400" text-anchor="end">Mean</text>
+<text x="752" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.800</text>
+<path d="M752 151V455" stroke="#d4dfe8"/>
+<text x="874" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.835</text>
+<path d="M874 151V455" stroke="#d4dfe8"/>
+<text x="996" y="137" font-size="13" fill="#52677b" font-weight="400" text-anchor="middle">0.870</text>
+<path d="M996 151V455" stroke="#d4dfe8"/>
+<text x="585" y="177" font-size="15" fill="#152e48" font-weight="700" text-anchor="start">Swin-Unet</text>
+<path d="M964.6513437527623 172H977.688763990421" stroke="#007761" stroke-width="2"/>
+<circle cx="964.65" cy="168" r="5" fill="#007761" stroke="white"/>
+<circle cx="975.42" cy="172" r="5" fill="#007761" stroke="white"/>
+<circle cx="977.69" cy="176" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="177" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8633</text>
+<text x="585" y="221" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">TransUNet</text>
+<path d="M937.5520134600403 216H969.8446868381101" stroke="#007761" stroke-width="2"/>
+<circle cx="937.55" cy="212" r="5" fill="#007761" stroke="white"/>
+<circle cx="966.69" cy="216" r="5" fill="#007761" stroke="white"/>
+<circle cx="969.84" cy="220" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="221" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8591</text>
+<text x="585" y="265" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">U-Net</text>
+<path d="M944.5596488790724 260H964.195435388995" stroke="#007761" stroke-width="2"/>
+<circle cx="944.56" cy="256" r="5" fill="#007761" stroke="white"/>
+<circle cx="948.81" cy="260" r="5" fill="#007761" stroke="white"/>
+<circle cx="964.20" cy="264" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="265" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8575</text>
+<text x="585" y="309" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">ResNet34-U-Net</text>
+<path d="M944.77140365047 304H949.6881591578305" stroke="#007761" stroke-width="2"/>
+<circle cx="944.77" cy="300" r="5" fill="#007761" stroke="white"/>
+<circle cx="949.69" cy="304" r="5" fill="#007761" stroke="white"/>
+<circle cx="949.27" cy="308" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="309" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8562</text>
+<text x="585" y="353" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">LeViT-UNet-192</text>
+<path d="M932.5642544462866 348H942.7055656248303" stroke="#007761" stroke-width="2"/>
+<circle cx="942.71" cy="344" r="5" fill="#007761" stroke="white"/>
+<circle cx="938.05" cy="348" r="5" fill="#007761" stroke="white"/>
+<circle cx="932.56" cy="352" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="353" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8533</text>
+<text x="585" y="397" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">U-Mamba Bot</text>
+<path d="M917.3746838439417 392H941.8855520954191" stroke="#007761" stroke-width="2"/>
+<circle cx="917.37" cy="388" r="5" fill="#007761" stroke="white"/>
+<circle cx="935.24" cy="392" r="5" fill="#007761" stroke="white"/>
+<circle cx="941.89" cy="396" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="397" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8515</text>
+<text x="585" y="441" font-size="15" fill="#152e48" font-weight="400" text-anchor="start">Segmenter</text>
+<path d="M759.54856906111 436H763.0040286280056" stroke="#007761" stroke-width="2"/>
+<circle cx="763.00" cy="432" r="5" fill="#007761" stroke="white"/>
+<circle cx="761.40" cy="436" r="5" fill="#007761" stroke="white"/>
+<circle cx="759.55" cy="440" r="5" fill="#007761" stroke="white"/>
+<text x="1085" y="441" font-size="16" fill="#007761" font-weight="700" text-anchor="end">0.8027</text>
+<path d="M30 472H1090" stroke="#c7d4e0"/>
+<text x="30" y="505" font-size="15" fill="#4c6177" font-weight="400" text-anchor="start">Seeds 42, 100 and 2026   /   1,000 classification images   /   860 segmentation pairs   /   Different horizontal scales</text>
+</g></svg>

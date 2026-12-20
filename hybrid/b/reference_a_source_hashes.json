@@ -1,0 +1,10 @@
+{
+  "artifact_io.py": "22bfa5138fd670ac4ce5c4d82b18adbad22ecffbf69e67091158d38495d2835c",
+  "experiment_config.py": "2cc2036274019278f9ec4508e7580198f83d4d2f092f8c454575542e9caf18d5",
+  "hybrid_model.py": "04215f4bed04b654169179133948ec3937095a177f44a5998ed33c867351768b",
+  "make_figures.py": "bbbda9d08c90608b57b199f1a3bb7ed8036e1c1547feedab28d6951568a6e7bb",
+  "run_experiment_a.py": "ca1e8f3af7921d259eba1eb2be8215af02e0e8d6eed8992f9ad6a278b9647b67",
+  "segmentation_data.py": "32badce2f36bf10c790fffa9a4748360f4ab62422d8a8473dee524d1059b6c58",
+  "segmentation_metrics.py": "8f2965b6ebc8847d30d992f47cda30e2d9de695f780858ae6bb8a7d7615636b9",
+  "train_experiment_a.py": "0f0e2fd3b3f4f8d4d5bec4adb3b513f8518aa5c3b16503a6c14dd73e0cb82be9"
+}
